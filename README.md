@@ -208,9 +208,8 @@ dadurch ohne Pi, ohne Broker und ohne Bildschirm testbar.
 ## Tests
 
 ```bash
-python3 -m venv --system-site-packages .venv
-.venv/bin/pip install pytest PyYAML paho-mqtt requests
-.venv/bin/python -m pytest -q
+uv sync
+uv run pytest -q
 ```
 
 Nur fuer die Entwicklung. Auf dem Pi kommen alle Abhaengigkeiten als

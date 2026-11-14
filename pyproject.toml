@@ -1,0 +1,18 @@
+[project]
+name = "pi-panel"
+version = "0.1.0"
+description = "Kamera-Panel für Frigate auf dem Raspberry Pi"
+readme = "README.md"
+requires-python = ">=3.11"
+# Auf dem Pi kommen diese Pakete als Debian-Pakete ueber install.sh.
+# Die Angaben hier gelten fuer die Entwicklung und die Tests.
+dependencies = [
+    "requests>=2.34.2",
+    "PyYAML>=6.0.3",
+    "paho-mqtt>=2.1.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+]
